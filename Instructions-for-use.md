@@ -2,7 +2,7 @@
 
 0. First of all you have to know how to use plugins (IITC, drawtool and bookmark).
 
-1. In IITC, you need to manually add multiple portals to the bookmarks. The program will use these portals to find the HFC. The maximum number of portals is 1000 (You can use `Portal List` or [a modified portals2json.user.js](https://github.com/Konano/Ingress-Field-Design/blob/master/portals2json.user.js) to make this step faster).
+1. In IITC, you need to manually add multiple portals to the bookmarks. The program will use these portals to find the HFC. The maximum number of portals is 1000 (You can use `Portal List` or [a modified portals2json.user.js](https://github.com/Konano/Ingress-Field-Design/raw/master/portals2json.user.js) to make this step faster).
 
 ![Use `Portal List`](https://github.com/Konano/Ingress-Field-Design/blob/master/wiki/01.jpg)
 

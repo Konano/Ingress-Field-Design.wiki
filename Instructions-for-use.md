@@ -1,1 +1,13 @@
-Construction ...... 
+## To find the HCF
+
+0. First of all you have to know how to use plugins(IITC, drawtool and bookmark).
+1. In IITC, you need to manually add multiple portals to the bookmarks. The program will use these portals to find the HFC. The maximum number of portals is 1000.(You can use `Portal List` or `portals2json.js` to make this step faster)
+2. Download the [Program](https://github.com/Konano/Ingress-Field-Design/raw/master/mille-feuille_field.zip).
+3. Export the bookmarks to `portal.txt`.
+4. Run `choose.exe`. If you use Linux, you should compile `choose.cpp` to get the executable file by yourself, after delete all `system("cls")` in the code.
+5. When the program displays some messages, press the `Enter` key.
+6. Wait for it to complete the search.
+7. If it completes, enter the number of HFC's layers you need, and press the `Enter` key.
+8. Wait until the program exits automatically, open the `result.txt`, you will find some plans included the drawtool and the bookmarks.
+
+The porgram can output 10 smallest, 10 biggest and 30 random plans. 

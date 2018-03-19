@@ -1,7 +1,7 @@
 Welcome to the Ingress-Field-Design wiki!
 
-# Instructions for use
+# How to use it?
 
-English
+[English](Instructions for use)
 
-中文
+[中文](使用说明)

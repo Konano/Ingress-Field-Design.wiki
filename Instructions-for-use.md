@@ -7,7 +7,7 @@
 4. Run `choose.exe`. If you use Linux, you should compile `choose.cpp` to get the executable file by yourself, after delete all `system("cls")` in the code.
 5. When the program displays some messages, press the `Enter` key.
 6. Wait for it to complete the search.
-7. If it completes, enter the number of HFC's layers you need, and press the `Enter` key.
+7. If it is completed, enter the number of HFC's layers you need, and press the `Enter` key.
 8. Wait until the program exits automatically, open the `result.txt`, you will find some plans included the drawtool and the bookmarks.
 
 The porgram can output 10 smallest, 10 biggest and 30 random plans. 

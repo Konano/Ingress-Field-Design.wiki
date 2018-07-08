@@ -1,3 +1,5 @@
+**You should download [THIS ONE](https://github.com/Konano/Ingress-Field-Design/releases) firstly.**
+
 ## To find the HCF
 
 0. First of all you have to know how to use plugins (IITC, drawtool and bookmark).

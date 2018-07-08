@@ -6,7 +6,7 @@
 
 ![Use `Portal List`](https://github.com/Konano/Ingress-Field-Design/blob/master/wiki/01.jpg)
 
-2. Download [the Program](https://github.com/Konano/Ingress-Field-Design/raw/master/mille-feuille_field.zip).
+2. Open Folder `HCF`.
 
 3. Export the bookmarks to `portal.txt`.
 

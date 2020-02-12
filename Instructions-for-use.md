@@ -12,7 +12,7 @@
 
 3. Export the bookmarks to `portal.txt`.
 
-4. Run `choose.exe`. (If you use Linux, you should compile `choose.cpp` to get the executable file by yourself, after deleting all `system("cls")` in the code)
+4. Run `choose.exe`. (Linux should use `choose.out`, MacOS should run `choose`)
 
 5. When the program displays some messages, press the `Enter` key.
 

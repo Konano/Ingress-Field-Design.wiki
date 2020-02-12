@@ -12,7 +12,7 @@
 
 3. Export the bookmarks to `portal.txt`.
 
-4. Run `choose.exe`. (Linux should use `choose.out`, MacOS should run `choose`)
+4. Run `choose.exe`. (Linux should use `choose.out`, macOS should run `choose`)
 
 5. When the program displays some messages, press the `Enter` key.
 
